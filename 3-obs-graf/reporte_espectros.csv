@@ -1,0 +1,12 @@
+archivo,fecha,hora,localidad,azimut,elevacion,pico_maximo,frecuencia_pico_mhz,ruido_fondo,snr,velocidad_radial_kms
+2026-05-31_00.25.05.7_Anytown_0_0_spectrum.csv,2026-05-31,00.25.05.7,Anytown,0,0,166.1627,1420.4917,0.0,0,-18.140493978224068
+2026-05-31_00.26.48.9_Villaviciosa de Odón_130_30_spectrum.csv,2026-05-31,00.26.48.9,Villaviciosa de Odón,130,30,166.6986,1416.6978,0.0,0,782.6043675555253
+2026-05-31_00.26.49.3_Villaviciosa de Odón_130_30_spectrum.csv,2026-05-31,00.26.49.3,Villaviciosa de Odón,130,30,166.2189,1416.6978,0.0,0,782.6043675555253
+2026-05-31_00.34.05.1_Villaviciosa de Odón_120_35_spectrum.csv,2026-05-31,00.34.05.1,Villaviciosa de Odón,120,35,135.2742,1420.5112,0.0,0,-22.256186220985207
+2026-05-31_00.34.05.5_Villaviciosa de Odón_120_35_spectrum.csv,2026-05-31,00.34.05.5,Villaviciosa de Odón,120,35,135.2162,1420.5112,0.0,0,-22.256186220985207
+2026-05-31_00.35.24.6_Villaviciosa de Odón_120_40_spectrum.csv,2026-05-31,00.35.24.6,Villaviciosa de Odón,120,40,114.1338,1420.5063,0.0,0,-21.22198663179185
+2026-05-31_00.38.20.9_Villaviciosa de Odón_135_30_spectrum.csv,2026-05-31,00.38.20.9,Villaviciosa de Odón,135,30,124.9521,1420.4893,0.0,0,-17.633947240633532
+2026-05-31_00.48.45.0_Villaviciosa de Odón_60_30_spectrum.csv,2026-05-31,00.48.45.0,Villaviciosa de Odón,60,30,130.0605,1420.543,0.0,0,-28.96793049383185
+2026-05-31_00.48.45.4_Villaviciosa de Odón_60_30_spectrum.csv,2026-05-31,00.48.45.4,Villaviciosa de Odón,60,30,129.9384,1420.543,0.0,0,-28.96793049383185
+2026-05-31_00.50.06.5_Villaviciosa de Odón_60_35_spectrum.csv,2026-05-31,00.50.06.5,Villaviciosa de Odón,60,35,81.92,1420.5332,0.0,0,-26.899531315445145
+2026-05-31_00.50.06.9_Villaviciosa de Odón_60_35_spectrum.csv,2026-05-31,00.50.06.9,Villaviciosa de Odón,60,35,82.1464,1420.5332,0.0,0,-26.899531315445145
